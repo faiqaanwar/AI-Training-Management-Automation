@@ -32,23 +32,18 @@ Google Sheets – Store and update processed information.
 ## Project Status
 
 Initial working prototype developed as an independent learning and practical implementation project.
-
 Further development will include improved workflow capabilities, additional automation features and enhanced data management.
 
 ## Learning Outcomes
 
 Practical experience with n8n workflow development.
-
 Understanding AI agent and automation concepts.
-
 Integration of Generative AI with Google Sheets.
-
 Application of prompt engineering.
-
 Development of AI-powered administrative solutions.
 
 ## Author
 
 Independent Learning & Practical Project
 
-Focus Areas: AI Agents | Workflow Automation | Generative AI | Data Analytics
+## Focus Areas: AI Agents | Workflow Automation | Generative AI | Data Analytics
